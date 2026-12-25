@@ -3,7 +3,7 @@
   "version": "1.1.1",
   "private": true,
   "dependencies": {
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "babel-runtime": "^6.26.0",
     "emoji-mart": "^2.11.2",
     "fomantic-ui-css": "^2.8.8",
