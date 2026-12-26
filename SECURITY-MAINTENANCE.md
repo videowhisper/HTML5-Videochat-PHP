@@ -17,3 +17,7 @@ The next slice replaces CRA 4 with a maintained reproducible build, preserving p
 ## Dependency security maintenance — 2026-12-20
 
 The Node transport dependency `ws` is pinned to 8.23.4 through the Engine.IO client override, addressing CVE-2026-140009 (fixed in 8.23.0). The lock also updates semver to 6.3.2 and 7.8.6 for GHSA-rfgr-cjwv-66j6. The existing browser client remains on Engine.IO 6.6.8 and the emitted JavaScript, CSS and media hashes are identical; the regenerated dependency notice and manifest reflect the lock. Clean install, build, existing tests, local polling/WebSocket upgrade/direct transport echo, and full npm audit passed with zero findings. Keep the override until upgrading Engine.IO client to a compatible release with a fixed ws range, and rerun the dependency and asset checks before removing it.
+
+## Axios security maintenance — 26 December 2026
+
+The browser build uses Axios 1.22.0 for [CVE-2026-144616](https://github.com/advisories/GHSA-26pv-57r2-4g6r). Keep endpoint selection under host control. Avoid combining a slash-only base URL with untrusted request paths. Verify the lock, runtime hashes and updated license notices together when rebuilding.

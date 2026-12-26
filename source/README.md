@@ -1,4 +1,4 @@
-# Bundled HTML5 Videochat source — 2026.11.17
+# Bundled HTML5 Videochat source — 2026.12.26
 
 This is the human-readable source for this PHP edition's generated assets. Existing VideoWhisper application/demo licensing and modeVersion license checks are unchanged. This build-tool migration does not relicense the app or introduce Free/Pro gates.
 
